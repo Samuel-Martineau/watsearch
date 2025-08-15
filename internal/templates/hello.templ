@@ -1,0 +1,15 @@
+package templates
+
+templ Hello(name string) {
+	<!DOCTYPE html>
+	<html>
+		<head>
+			<title>{ name }</title>
+		</head>
+		<body>
+			for i := range 10 {
+				<div>(#{ i }) Hello, <b>{ name }</b></div>
+			}
+		</body>
+	</html>
+}
